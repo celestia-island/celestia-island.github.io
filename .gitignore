@@ -1,34 +1,3 @@
-node_modules
-dist/
-target/
 
-# pnpm-lock.yaml IS committed — it pins resolved versions so devtools
-# `prefetch` picks pnpm (not npm) and CI caching works.
-# Only foreign lock files are kept out of this pnpm-only repo.
-package-lock.json
-yarn.lock
-
-*.tsbuildinfo
-
-# Logs
-*.log
-
-# Editor / OS cruft
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Python cache
-__pycache__/
-*.py[cod]
-
-# Local environment (docker compose reads .env; keep .env.example in git)
-.env
-.env.local
-!.env.example
-
-# celestia-devtools: staged-on-demand shared justfile recipes (just fetch)
-/.just/
-/celestia-devtools.just
+# mimosa security-scan state
+.mimosa/
