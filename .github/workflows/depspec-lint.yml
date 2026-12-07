@@ -7,4 +7,4 @@ on:
 
 jobs:
   depspec:
-    uses: celestia-island/celestia-devtools/.github/workflows/depspec-lint.yml@c45f1881e00cb55d0a2a1fcf57b28734ece119bb
+    uses: celestia-island/celestia-devtools/.github/workflows/depspec-lint.yml@26011fe6efd9b8f76df7a0456c69b48868ef364c
