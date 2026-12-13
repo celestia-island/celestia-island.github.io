@@ -1,14 +1,30 @@
+<p align="center"><img src="https://raw.githubusercontent.com/celestia-island/celestia-island.github.io/main/res/logos/celestia.webp" alt="Celestia Island" width="180"/></p>
+
+<h1 align="center">Celestia Island</h1>
+
+<div align="center">
+<strong>The official website for Celestia Island</strong>
+</div>
+
+<br />
+
 <div align="center">
 
-<img src="res/logos/celestia.webp" alt="Celestia Island" width="200"/>
-
-# Celestia Island
-
-**[celestia.world](https://celestia.world)**
-
-The official website for [Celestia Island](https://github.com/celestia-island), built with Vue 3, Three.js, and UnoCSS.
+[![License: SySL 1.0](https://img.shields.io/badge/license-SySL%201.0-blue)](LICENSE)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/celestia-island/celestia-island.github.io/deploy.yml?branch=main&label=Deploy)](https://github.com/celestia-island/celestia-island.github.io/actions/workflows/deploy.yml)
+[![Website](https://img.shields.io/badge/site-celestia.world-blue)](https://celestia.world)
 
 </div>
+
+<br />
+
+<div align="center">
+
+**English** · [简体中文](docs/zh-Hans/about.md) · [繁體中文](docs/zh-Hant/about.md) · [日本語](docs/ja/about.md) · [한국어](docs/ko/about.md) · [Français](docs/fr/about.md) · [Español](docs/es/about.md) · [Русский](docs/ru/about.md)
+
+</div>
+
+The official website for [Celestia Island](https://github.com/celestia-island) at [celestia.world](https://celestia.world), built with Vue 3, Three.js, and UnoCSS.
 
 ## Development
 
