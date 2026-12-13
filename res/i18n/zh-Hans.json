@@ -130,7 +130,7 @@
   },
   "midori": {
     "name": "Midori",
-    "tagline": "一个场景引擎：场景即配置文件，插件解释它们，Bevy 负责渲染",
+    "tagline": "场景写进配置文件，由插件渲染",
     "description": "一个场景就是一份 TOML 文档——每个节点说明自己是哪一类事物，拥有该类型的插件用 Bevy 把它画出来。",
     "shortLabel": "场景引擎"
   },

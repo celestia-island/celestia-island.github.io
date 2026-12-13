@@ -130,7 +130,7 @@
   },
   "midori": {
     "name": "Midori",
-    "tagline": "A scene engine: scenes are configuration files, plugins interpret them, Bevy renders them",
+    "tagline": "Scenes in configuration files, drawn by plugins",
     "description": "A scene is one TOML document — every node says what kind of thing it is, and the plugin that owns that kind draws it with Bevy.",
     "shortLabel": "Scene Engine"
   },

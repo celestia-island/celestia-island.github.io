@@ -130,7 +130,7 @@
   },
   "midori": {
     "name": "Midori",
-    "tagline": "Un motor de escenas: las escenas son ficheros de configuración, los plugins las interpretan, Bevy las dibuja",
+    "tagline": "Escenas en configuración, dibujadas por plugins",
     "description": "Una escena es un único documento TOML — cada nodo dice qué clase de cosa es, y el plugin que posee esa clase lo dibuja con Bevy.",
     "shortLabel": "Motor de Escenas"
   },

@@ -130,7 +130,7 @@
   },
   "midori": {
     "name": "Midori",
-    "tagline": "Un moteur de scène : les scènes sont des fichiers de configuration, les greffons les interprètent, Bevy les dessine",
+    "tagline": "Scènes en configuration, dessinées par greffons",
     "description": "Une scène tient en un seul document TOML — chaque nœud dit de quel genre de chose il s'agit, et le greffon qui possède ce genre le dessine avec Bevy.",
     "shortLabel": "Moteur de scène"
   },

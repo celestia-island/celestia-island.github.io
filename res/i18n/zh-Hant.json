@@ -130,7 +130,7 @@
   },
   "midori": {
     "name": "Midori",
-    "tagline": "場景引擎：場景是設定檔，外掛解讀它們，Bevy 渲染它們",
+    "tagline": "場景寫進設定檔，由外掛渲染",
     "description": "一個場景就是一份 TOML 文件——每個節點說明自己是哪一類東西，擁有那一類的外掛用 Bevy 把它畫出來。",
     "shortLabel": "場景引擎"
   },
