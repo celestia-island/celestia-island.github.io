@@ -128,6 +128,12 @@
     "description": "把一個 Markdown 資料夾變成靜態、多語言的文件站台——無需 JS 框架，無需 Node 工具鏈。",
     "shortLabel": "Markdown 站台產生器"
   },
+  "midori": {
+    "name": "Midori",
+    "tagline": "場景寫進設定檔，由外掛渲染",
+    "description": "一個場景就是一份 TOML 文件——每個節點說明自己是哪一類東西，擁有那一類的外掛用 Bevy 把它畫出來。",
+    "shortLabel": "場景引擎"
+  },
   "kou": {
     "name": "Kou",
     "tagline": "獨立的虛擬終端引擎",

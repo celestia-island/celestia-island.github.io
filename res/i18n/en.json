@@ -128,6 +128,12 @@
     "description": "Turn a folder of Markdown into a static, multilingual docs site — no JS framework, no Node toolchain.",
     "shortLabel": "Markdown Site Generator"
   },
+  "midori": {
+    "name": "Midori",
+    "tagline": "Scenes in configuration files, drawn by plugins",
+    "description": "A scene is one TOML document — every node says what kind of thing it is, and the plugin that owns that kind draws it with Bevy.",
+    "shortLabel": "Scene Engine"
+  },
   "kou": {
     "name": "Kou",
     "tagline": "Standalone terminal engine",

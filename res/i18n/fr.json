@@ -128,6 +128,12 @@
     "description": "Transformez un dossier de Markdown en un site de documentation statique et multilingue — sans framework JS, sans toolchain Node.",
     "shortLabel": "Générateur de Sites Markdown"
   },
+  "midori": {
+    "name": "Midori",
+    "tagline": "Scènes en configuration, dessinées par greffons",
+    "description": "Une scène tient en un seul document TOML — chaque nœud dit de quel genre de chose il s'agit, et le greffon qui possède ce genre le dessine avec Bevy.",
+    "shortLabel": "Moteur de scène"
+  },
   "kou": {
     "name": "Kou",
     "tagline": "Moteur de terminal autonome",
