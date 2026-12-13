@@ -128,6 +128,12 @@
     "description": "把一个 Markdown 文件夹变成静态、多语言的文档站点——无需 JS 框架，无需 Node 工具链。",
     "shortLabel": "Markdown 站点生成器"
   },
+  "midori": {
+    "name": "Midori",
+    "tagline": "一个场景引擎：场景即配置文件，插件解释它们，Bevy 负责渲染",
+    "description": "一个场景就是一份 TOML 文档——每个节点说明自己是哪一类事物，拥有该类型的插件用 Bevy 把它画出来。",
+    "shortLabel": "场景引擎"
+  },
   "kou": {
     "name": "Kou",
     "tagline": "独立的虚拟终端引擎",

@@ -30,6 +30,7 @@ import himariLogo from '@res/logos/himari.webp'
 import kotamaLogo from '@res/logos/kotama.webp'
 import shunLogo from '@res/logos/shun.webp'
 import cherinoLogo from '@res/logos/cherino.webp'
+import midoriLogo from '@res/logos/midori.webp'
 import './ProjectCard.scss'
 
 const logoMap: Record<string, string> = {
@@ -59,6 +60,7 @@ const logoMap: Record<string, string> = {
   kotama: kotamaLogo,
   shun: shunLogo,
   cherino: cherinoLogo,
+  midori: midoriLogo,
 }
 
 const statusMap: Record<string, { bg: string; color: string }> = {

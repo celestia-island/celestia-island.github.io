@@ -128,6 +128,12 @@
     "description": "Markdownのフォルダを静的かつ多言語のドキュメントサイトに変える——JSフレームワークもNodeツールチェーンも不要。",
     "shortLabel": "Markdownサイト生成器"
   },
+  "midori": {
+    "name": "Midori",
+    "tagline": "シーンエンジン：シーンは設定ファイル、プラグインが解釈し、Bevy が描画する",
+    "description": "シーンは1つのTOML文書——各ノードは自分がどんな種類のものなのかを示し、その種類を所有するプラグインがBevyで描画する。",
+    "shortLabel": "シーンエンジン"
+  },
   "kou": {
     "name": "Kou",
     "tagline": "単体の仮想ターミナルエンジン",

@@ -128,6 +128,12 @@
     "description": "Convierte una carpeta de Markdown en un sitio de documentación estático y multilingüe — sin framework JS, sin toolchain de Node.",
     "shortLabel": "Generador de Sitios Markdown"
   },
+  "midori": {
+    "name": "Midori",
+    "tagline": "Un motor de escenas: las escenas son ficheros de configuración, los plugins las interpretan, Bevy las dibuja",
+    "description": "Una escena es un único documento TOML — cada nodo dice qué clase de cosa es, y el plugin que posee esa clase lo dibuja con Bevy.",
+    "shortLabel": "Motor de Escenas"
+  },
   "kou": {
     "name": "Kou",
     "tagline": "Motor de terminal autónomo",
